@@ -23,6 +23,7 @@ class Board
           counter += 1
         else
           cell_value = cell
+          counter += 1
         end
 
         # Print cell value
@@ -32,5 +33,12 @@ class Board
       # Print newline
       print "\n"
     end
+
+    print "\n"
+  end
+
+  # Takes in col, row and piece and replaces the cell in that row and col with the specified piece
+  def make_move(col, row, piece)
+    self.board[row][col] = piece
   end
 end
