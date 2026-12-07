@@ -37,8 +37,23 @@ class Board
     print "\n"
   end
 
+  # Checks if given cell is a valid move
+  def valid?(col, row)
+    if (col > 2 || row > 2)
+      return false
+    elsif (board[row][col] == "O" || board[row][col] == "X")
+      return false  
+    end
+
+    return true
+  end
+
   # Takes in col, row and piece and replaces the cell in that row and col with the specified piece
   def make_move(col, row, piece)
-    self.board[row][col] = piece
+    if (valid?(col, row))
+      self.board[row][col] = piece
+    else
+      puts "Sorry! Invalid move.\n\n"
+    end
   end
 end
