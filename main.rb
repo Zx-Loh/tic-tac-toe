@@ -13,6 +13,7 @@ board.print_board
 
 # Create players
 player1 = Player.new("O")
+player2 = Player.new("X")
 
 player1.player_move(2, board)
 
