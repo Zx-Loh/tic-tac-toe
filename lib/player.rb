@@ -14,4 +14,17 @@ class Player
 
     board.make_move(cell_col, cell_row, piece)
   end
+
+  # TODO
+  # Takes in the current state of the board and plays through one turn with the current player
+  # Handles everything in one turn's game loop, which includes getting a move, playing it,
+  # and checking for win conditions
+  def take_turn(board)
+    # Get player move
+     
+    # Make player move
+    
+    # Check for win conditions
+    
+  end
 end
