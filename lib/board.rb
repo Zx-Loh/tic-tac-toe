@@ -16,8 +16,8 @@ class Board
     
     counter = 1
     
-    self.board.each_with_index() do |row, i|
-      row.each_with_index() do |cell, j|
+    self.board.each() do |row|
+      row.each() do |cell|
         unless cell == "X" || cell == "O"
           cell_value = counter
           counter += 1
