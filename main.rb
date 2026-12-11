@@ -15,6 +15,6 @@ board.print_board
 player1 = Player.new("O")
 player2 = Player.new("X")
 
-player1.player_move(2, board)
+player1.take_turn(board)
+player2.take_turn(board)
 
-board.print_board
