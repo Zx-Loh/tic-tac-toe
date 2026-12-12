@@ -19,6 +19,7 @@ class Player
   # Handles everything in one turn's game loop, which includes getting a move and playing it
   def take_turn(board)
     # Get player move
+    print "Key in a cell number (1-9) to make your move: "
     cell = gets.chomp.to_i
 
     # Make player move
