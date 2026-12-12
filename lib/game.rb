@@ -3,6 +3,7 @@ class Game
   def initialize()
     # Initialize game object to hold information about current game
     @game_over = false
+    @draw = false
   end
 
   # Method to check if the game has been won
@@ -14,6 +15,19 @@ class Game
 
     if row != 0 || col != 0 || diagonal != 0
       @game_over = true
+
+      if row + col + diagonal == 1
+        puts "O wins!"
+      else
+        puts "X wins!"
+      end
+    end
+
+    # Check for draw
+    if board.board.all? { |cell| cell == "O" or cell == "X"}
+      @game_over = true
+      @draw = true
+      puts "It's a tie!"
     end
 
     return @game_over
