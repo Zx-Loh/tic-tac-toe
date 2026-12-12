@@ -15,6 +15,14 @@ board.print_board
 player1 = Player.new("O")
 player2 = Player.new("X")
 
-player1.take_turn(board)
-player2.take_turn(board)
+while game.won?(board) == false
+    player1.take_turn(board)
 
+    if game.won?(board)
+      break
+    end
+
+    player2.take_turn(board)
+end
+
+puts "Game Over!"
