@@ -13,7 +13,7 @@ class Board
   def print_board
     # Loop through nested array and print out value of each cell
     # Display the cell number if empty, otherwise show value
-    
+    puts "\n"
     counter = 1
     
     self.board.each() do |row|
